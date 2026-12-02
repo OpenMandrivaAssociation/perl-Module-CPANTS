@@ -2,11 +2,11 @@
 
 Name:		perl-%{module}
 Version:	0.20030725
-Release:	8
+Release:	9
 Summary:	CPAN module testing
 License:	GPL or Artistic
 Group:		Development/Perl
-Url:		https://search.cpan.org/dist/%{module}
+Url:		https://metacpan.org/dist/Module-CPANTS
 Source:		http://www.cpan.org/modules/by-module/Module/%{module}-%{version}.tar.bz2
 BuildRequires:	make
 BuildRequires:	perl-devel
